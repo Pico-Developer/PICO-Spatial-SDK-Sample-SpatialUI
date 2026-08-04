@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!--
+  Copyright 2025 - 2026 PICO. All rights reserved.
+
+  Licensed under the Apache License, Version 2.0 (the "License");
+  you may not use this file except in compliance with the License.
+  You may obtain a copy of the License at
+
+      http://www.apache.org/licenses/LICENSE-2.0
+
+  Unless required by applicable law or agreed to in writing, software
+  distributed under the License is distributed on an "AS IS" BASIS,
+  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  See the License for the specific language governing permissions and
+  limitations under the License.
+-->
+<resources>
+    <string name="sui_sample_birthday_label">Datum narození</string>
+    <string name="sui_sample_cancel">Zrušit</string>
+    <string name="sui_sample_common_empty_description">Žádné komponenty k zobrazení</string>
+    <string name="sui_sample_common_empty_title">Žádný obsah</string>
+    <string name="sui_sample_component_usage_coach_mark">Tato aplikace představuje běžné komponenty UI. Ty můžete rovnou použít ve svých aplikacích.</string>
+    <string name="sui_sample_component_usage_sample">Představení komponent SpatialUI</string>
+    <string name="sui_sample_confirm">Potvrdit</string>
+    <string name="sui_sample_content_detail_page_3d_convert">Převést na prostorovou fotku</string>
+    <string name="sui_sample_content_detail_page_immersive_experience">Pohlcující zobrazení</string>
+    <string name="sui_sample_content_detail_page_mark_description">Interaktivní jsou pouze tlačítka „Přiblížit“, „Převést na prostorovou fotku“ a „Více“ na panelu nástrojů. Ostatní ovládací prvky slouží jen jako ukázka.</string>
+    <string name="sui_sample_content_detail_page_mark_interactive_function">Interaktivní prvky</string>
+    <string name="sui_sample_content_detail_page_more_actions">Více</string>
+    <string name="sui_sample_content_detail_page_report">Nahlásit</string>
+    <string name="sui_sample_content_detail_page_share">Sdílet</string>
+    <string name="sui_sample_content_detail_page_snack_message">Převádění na prostorovou fotku…</string>
+    <string name="sui_sample_content_detail_page_zoom_out">Přiblížit</string>
+    <string name="sui_sample_content_detail_page_zoom_ratio">Lupa</string>
+    <string name="sui_sample_date_picker_title">Vyberte datum</string>
+    <string name="sui_sample_feedback_label_problem_module">Modul</string>
+    <string name="sui_sample_feedback_label_problem_type">Typ problému</string>
+    <string name="sui_sample_feedback_placeholder_problem_module_input">Zadej název funkce nebo aplikace</string>
+    <string name="sui_sample_feedback_problem_type_account">Problém s účtem</string>
+    <string name="sui_sample_feedback_problem_type_community">Komunitní prvky</string>
+    <string name="sui_sample_feedback_problem_type_suggestion">Návrh</string>
+    <string name="sui_sample_feedback_problem_type_traffic">Problém s provozem</string>
+    <string name="sui_sample_follow">Sledovat</string>
+    <string name="sui_sample_follow_list_tab_follow_mutual">Vzájemní sledující</string>
+    <string name="sui_sample_follow_list_tab_followers">Sledující</string>
+    <string name="sui_sample_follow_list_tab_following">Sleduji</string>
+    <string name="sui_sample_follow_list_tab_recommended">Návrhy</string>
+    <string name="sui_sample_font_size_desc">Upravte velikost písma v aplikaci pomocí posuvníku.</string>
+    <string name="sui_sample_font_size_label">Velikost písma</string>
+    <string name="sui_sample_font_size_large">Velké</string>
+    <string name="sui_sample_font_size_small">Malé</string>
+    <string name="sui_sample_function_settings">Prvky</string>
+    <string name="sui_sample_have_guess">Doporučené pro vás</string>
+    <string name="sui_sample_i_known">Rozumím</string>
+    <string name="sui_sample_juvenile_mode_desc">Tento režim nabízí vybraný vzdělávací obsah. Funkce jako dárky a dobíjení budou vypnuté. Používání je omezeno na 40 minut denně a aplikace nebude dostupná mezi 22:00 a 6:00.</string>
+    <string name="sui_sample_juvenile_mode_label">Rodičovská kontrola</string>
+    <string name="sui_sample_juvenile_mode_title">Zapnout rodičovskou kontrolu</string>
+    <string name="sui_sample_nav_item_about">O aplikaci</string>
+    <string name="sui_sample_nav_item_browser_history">Historie</string>
+    <string name="sui_sample_nav_item_download_history">Stahování</string>
+    <string name="sui_sample_nav_item_feedback">Zpětná vazba</string>
+    <string name="sui_sample_nav_item_follow_list">Spojení</string>
+    <string name="sui_sample_nav_item_legal_notice">Právní informace</string>
+    <string name="sui_sample_nav_item_preference_analysis">Preference obsahu</string>
+    <string name="sui_sample_nav_item_setting">Obecná nastavení</string>
+    <string name="sui_sample_phone_number_label">Telefonní číslo</string>
+    <string name="sui_sample_privacy_policy">Oznámení o ochraně osobních údajů</string>
+    <string name="sui_sample_recommended">Vybrané</string>
+    <string name="sui_sample_recommended_apps">Doporučené</string>
+    <string name="sui_sample_search">Hledat</string>
+    <string name="sui_sample_search_category_classic_games">Klasické hry</string>
+    <string name="sui_sample_search_category_movie_explanation">Rozbory filmů</string>
+    <string name="sui_sample_search_category_travel_guide">Cestovní průvodci</string>
+    <string name="sui_sample_search_keyword_developer_platform">Platforma pro vývojáře</string>
+    <string name="sui_sample_search_keyword_national_day_hot_activity">Nejzajímavější události</string>
+    <string name="sui_sample_search_keyword_national_day_niche_tourist_attractions">Tipy na cestování</string>
+    <string name="sui_sample_search_keyword_pico_new_gameplay">Nové v PICO</string>
+    <string name="sui_sample_search_result">Výsledky hledání</string>
+    <string name="sui_sample_search_suggestion_design_guide">Designové návody</string>
+    <string name="sui_sample_search_suggestion_mom_retired_study_abroad">Prozkoumat XR aplikace</string>
+    <string name="sui_sample_search_suggestion_spatial_ui_tutorial">Tutoriály ke komponentám SpatialUI</string>
+    <string name="sui_sample_storage_space_label">Úložiště</string>
+    <string name="sui_sample_storage_usage_desc">Stahování: 36,8 GB, mezipaměť: 495,9 MB</string>
+    <string name="sui_sample_submit">Odeslat</string>
+    <string name="sui_sample_user_center">Já</string>
+    <string name="sui_sample_user_name_placeholder">Uživatelské jméno</string>
+    <string name="sui_sample_feedback_question_description">Popis</string>
+</resources>

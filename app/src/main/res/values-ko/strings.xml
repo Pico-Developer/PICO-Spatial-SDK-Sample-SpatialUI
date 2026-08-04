@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!--
+  Copyright 2025 - 2026 PICO. All rights reserved.
+
+  Licensed under the Apache License, Version 2.0 (the "License");
+  you may not use this file except in compliance with the License.
+  You may obtain a copy of the License at
+
+      http://www.apache.org/licenses/LICENSE-2.0
+
+  Unless required by applicable law or agreed to in writing, software
+  distributed under the License is distributed on an "AS IS" BASIS,
+  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  See the License for the specific language governing permissions and
+  limitations under the License.
+-->
+<resources>
+    <string name="sui_sample_birthday_label">생일</string>
+    <string name="sui_sample_cancel">취소</string>
+    <string name="sui_sample_common_empty_description">표시할 구성 요소가 없습니다</string>
+    <string name="sui_sample_common_empty_title">콘텐츠 없음</string>
+    <string name="sui_sample_component_usage_coach_mark">이 앱은 일반적인 UI 구성 요소를 보여줍니다. 바로 내 앱에 적용할 수 있습니다.</string>
+    <string name="sui_sample_component_usage_sample">SpatialUI 구성 요소 쇼케이스</string>
+    <string name="sui_sample_confirm">확인</string>
+    <string name="sui_sample_content_detail_page_3d_convert">공간 사진으로 변환</string>
+    <string name="sui_sample_content_detail_page_immersive_experience">몰입형 뷰</string>
+    <string name="sui_sample_content_detail_page_mark_description">도구 모음에서 \"확대\", \"공간 사진으로 변환\", \"더 보기\" 버튼만 상호 작용을 할 수 있습니다. 다른 제어 기능은 데모 목적에 한합니다.</string>
+    <string name="sui_sample_content_detail_page_mark_interactive_function">상호 작용 기능</string>
+    <string name="sui_sample_content_detail_page_more_actions">더 보기</string>
+    <string name="sui_sample_content_detail_page_report">신고</string>
+    <string name="sui_sample_content_detail_page_share">공유</string>
+    <string name="sui_sample_content_detail_page_snack_message">공간 사진으로 변환 중...</string>
+    <string name="sui_sample_content_detail_page_zoom_out">확대</string>
+    <string name="sui_sample_content_detail_page_zoom_ratio">확대/축소</string>
+    <string name="sui_sample_date_picker_title">날짜 선택</string>
+    <string name="sui_sample_feedback_label_problem_module">모듈</string>
+    <string name="sui_sample_feedback_label_problem_type">문제 유형</string>
+    <string name="sui_sample_feedback_placeholder_problem_module_input">기능 또는 앱 이름을 입력하세요</string>
+    <string name="sui_sample_feedback_problem_type_account">계정 문제</string>
+    <string name="sui_sample_feedback_problem_type_community">커뮤니티 기능</string>
+    <string name="sui_sample_feedback_problem_type_suggestion">제안</string>
+    <string name="sui_sample_feedback_problem_type_traffic">트래픽 문제</string>
+    <string name="sui_sample_follow">팔로우</string>
+    <string name="sui_sample_follow_list_tab_follow_mutual">맞팔로우</string>
+    <string name="sui_sample_follow_list_tab_followers">팔로워</string>
+    <string name="sui_sample_follow_list_tab_following">팔로잉</string>
+    <string name="sui_sample_follow_list_tab_recommended">제안</string>
+    <string name="sui_sample_font_size_desc">슬라이더로 앱 글꼴 크기를 조절하세요.</string>
+    <string name="sui_sample_font_size_label">글꼴 크기</string>
+    <string name="sui_sample_font_size_large">크게</string>
+    <string name="sui_sample_font_size_small">작게</string>
+    <string name="sui_sample_function_settings">기능</string>
+    <string name="sui_sample_have_guess">맞춤 추천</string>
+    <string name="sui_sample_i_known">확인</string>
+    <string name="sui_sample_juvenile_mode_desc">이 모드는 엄선된 교육 콘텐츠를 제공합니다. 선물하기, 충전 등의 기능은 비활성화됩니다. 하루 최대 40분만 사용할 수 있고, 오후 10시부터 오전 6시까지는 앱을 이용할 수 없습니다.</string>
+    <string name="sui_sample_juvenile_mode_label">자녀 보호 기능</string>
+    <string name="sui_sample_juvenile_mode_title">자녀 보호 기능 켜기</string>
+    <string name="sui_sample_nav_item_about">정보</string>
+    <string name="sui_sample_nav_item_browser_history">기록</string>
+    <string name="sui_sample_nav_item_download_history">다운로드</string>
+    <string name="sui_sample_nav_item_feedback">피드백</string>
+    <string name="sui_sample_nav_item_follow_list">관계</string>
+    <string name="sui_sample_nav_item_legal_notice">법률 정보</string>
+    <string name="sui_sample_nav_item_preference_analysis">콘텐츠 환경설정</string>
+    <string name="sui_sample_nav_item_setting">일반 설정</string>
+    <string name="sui_sample_phone_number_label">전화번호</string>
+    <string name="sui_sample_privacy_policy">개인정보 보호 고지</string>
+    <string name="sui_sample_recommended">추천</string>
+    <string name="sui_sample_recommended_apps">추천</string>
+    <string name="sui_sample_search">검색</string>
+    <string name="sui_sample_search_category_classic_games">고전 게임</string>
+    <string name="sui_sample_search_category_movie_explanation">영화 분석</string>
+    <string name="sui_sample_search_category_travel_guide">여행 가이드</string>
+    <string name="sui_sample_search_keyword_developer_platform">개발자 플랫폼</string>
+    <string name="sui_sample_search_keyword_national_day_hot_activity">인기 이벤트</string>
+    <string name="sui_sample_search_keyword_national_day_niche_tourist_attractions">여행지 추천</string>
+    <string name="sui_sample_search_keyword_pico_new_gameplay">PICO 신규 콘텐츠</string>
+    <string name="sui_sample_search_result">검색 결과</string>
+    <string name="sui_sample_search_suggestion_design_guide">디자인 가이드라인</string>
+    <string name="sui_sample_search_suggestion_mom_retired_study_abroad">XR 앱 탐색</string>
+    <string name="sui_sample_search_suggestion_spatial_ui_tutorial">SpatialUI 구성 요소 튜토리얼</string>
+    <string name="sui_sample_storage_space_label">저장 공간</string>
+    <string name="sui_sample_storage_usage_desc">다운로드: 36.8GB, 캐시: 495.9MB</string>
+    <string name="sui_sample_submit">제출</string>
+    <string name="sui_sample_user_center">사용자</string>
+    <string name="sui_sample_user_name_placeholder">사용자 이름</string>
+    <string name="sui_sample_feedback_question_description">설명</string>
+</resources>

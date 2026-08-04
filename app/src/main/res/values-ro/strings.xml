@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!--
+  Copyright 2025 - 2026 PICO. All rights reserved.
+
+  Licensed under the Apache License, Version 2.0 (the "License");
+  you may not use this file except in compliance with the License.
+  You may obtain a copy of the License at
+
+      http://www.apache.org/licenses/LICENSE-2.0
+
+  Unless required by applicable law or agreed to in writing, software
+  distributed under the License is distributed on an "AS IS" BASIS,
+  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  See the License for the specific language governing permissions and
+  limitations under the License.
+-->
+<resources>
+    <string name="sui_sample_birthday_label">Zi de naștere</string>
+    <string name="sui_sample_cancel">Anulează</string>
+    <string name="sui_sample_common_empty_description">Nu există componente de afișat</string>
+    <string name="sui_sample_common_empty_title">Nu există conținut</string>
+    <string name="sui_sample_component_usage_coach_mark">Această aplicație prezintă componente UI obișnuite. Le poți folosi direct în propriile aplicații.</string>
+    <string name="sui_sample_component_usage_sample">Prezentare componente SpatialUI</string>
+    <string name="sui_sample_confirm">Confirmă</string>
+    <string name="sui_sample_content_detail_page_3d_convert">Convertește în fotografie spațială</string>
+    <string name="sui_sample_content_detail_page_immersive_experience">Vizualizare imersivă</string>
+    <string name="sui_sample_content_detail_page_mark_description">Doar butoanele „Mărește”, „Convertește în fotografie spațială” și „Mai multe” din bara de instrumente sunt interactive. Alte comenzi sunt doar în scop demonstrativ.</string>
+    <string name="sui_sample_content_detail_page_mark_interactive_function">Funcții interactive</string>
+    <string name="sui_sample_content_detail_page_more_actions">Mai multe</string>
+    <string name="sui_sample_content_detail_page_report">Raportează</string>
+    <string name="sui_sample_content_detail_page_share">Partajează</string>
+    <string name="sui_sample_content_detail_page_snack_message">Se convertește în fotografie spațială...</string>
+    <string name="sui_sample_content_detail_page_zoom_out">Mărește</string>
+    <string name="sui_sample_content_detail_page_zoom_ratio">Mărește sau micșorează</string>
+    <string name="sui_sample_date_picker_title">Selectează data</string>
+    <string name="sui_sample_feedback_label_problem_module">Modul</string>
+    <string name="sui_sample_feedback_label_problem_type">Tip de problemă</string>
+    <string name="sui_sample_feedback_placeholder_problem_module_input">Introdu numele funcției sau al aplicației</string>
+    <string name="sui_sample_feedback_problem_type_account">Problemă cont</string>
+    <string name="sui_sample_feedback_problem_type_community">Funcții comunitate</string>
+    <string name="sui_sample_feedback_problem_type_suggestion">Sugestie</string>
+    <string name="sui_sample_feedback_problem_type_traffic">Problemă trafic</string>
+    <string name="sui_sample_follow">Urmărește</string>
+    <string name="sui_sample_follow_list_tab_follow_mutual">Urmăritori comuni</string>
+    <string name="sui_sample_follow_list_tab_followers">Urmăritori</string>
+    <string name="sui_sample_follow_list_tab_following">Urmărește</string>
+    <string name="sui_sample_follow_list_tab_recommended">Sugerate</string>
+    <string name="sui_sample_font_size_desc">Modifică dimensiunea fontului aplicației cu glisorul.</string>
+    <string name="sui_sample_font_size_label">Dimensiune font</string>
+    <string name="sui_sample_font_size_large">Mare</string>
+    <string name="sui_sample_font_size_small">Mic</string>
+    <string name="sui_sample_function_settings">Funcții</string>
+    <string name="sui_sample_have_guess">Sugerate pentru tine</string>
+    <string name="sui_sample_i_known">Am înțeles</string>
+    <string name="sui_sample_juvenile_mode_desc">Acest mod oferă o gamă atent selectată de materiale educaționale. Funcții precum cadouri și reîncărcări vor fi dezactivate. Utilizarea este limitată la 40 de minute pe zi, iar aplicația va fi indisponibilă între orele 22:00 și 6:00.</string>
+    <string name="sui_sample_juvenile_mode_label">Control parental</string>
+    <string name="sui_sample_juvenile_mode_title">Activează controlul parental</string>
+    <string name="sui_sample_nav_item_about">Despre</string>
+    <string name="sui_sample_nav_item_browser_history">Istoric</string>
+    <string name="sui_sample_nav_item_download_history">Descărcări</string>
+    <string name="sui_sample_nav_item_feedback">Feedback</string>
+    <string name="sui_sample_nav_item_follow_list">Conexiuni</string>
+    <string name="sui_sample_nav_item_legal_notice">Legal</string>
+    <string name="sui_sample_nav_item_preference_analysis">Preferințe de conținut</string>
+    <string name="sui_sample_nav_item_setting">Setări generale</string>
+    <string name="sui_sample_phone_number_label">Număr de telefon</string>
+    <string name="sui_sample_privacy_policy">Notificare de confidențialitate</string>
+    <string name="sui_sample_recommended">Evidențiate</string>
+    <string name="sui_sample_recommended_apps">Recomandate</string>
+    <string name="sui_sample_search">Caută</string>
+    <string name="sui_sample_search_category_classic_games">Jocuri clasice</string>
+    <string name="sui_sample_search_category_movie_explanation">Analize de film</string>
+    <string name="sui_sample_search_category_travel_guide">Ghiduri de călătorie</string>
+    <string name="sui_sample_search_keyword_developer_platform">Platformă pentru dezvoltatori</string>
+    <string name="sui_sample_search_keyword_national_day_hot_activity">Evenimente importante</string>
+    <string name="sui_sample_search_keyword_national_day_niche_tourist_attractions">Sugestii de călătorie</string>
+    <string name="sui_sample_search_keyword_pico_new_gameplay">Nou pe PICO</string>
+    <string name="sui_sample_search_result">Rezultate căutare</string>
+    <string name="sui_sample_search_suggestion_design_guide">Ghid de design</string>
+    <string name="sui_sample_search_suggestion_mom_retired_study_abroad">Explorează aplicații XR</string>
+    <string name="sui_sample_search_suggestion_spatial_ui_tutorial">Tutoriale pentru componentele SpatialUI</string>
+    <string name="sui_sample_storage_space_label">Stocare</string>
+    <string name="sui_sample_storage_usage_desc">Descărcări: 36,8 GB, memorie cache: 495,9 MB</string>
+    <string name="sui_sample_submit">Trimite</string>
+    <string name="sui_sample_user_center">Eu</string>
+    <string name="sui_sample_user_name_placeholder">Nume de utilizator</string>
+    <string name="sui_sample_feedback_question_description">Descriere</string>
+</resources>

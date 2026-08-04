@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!--
+  Copyright 2025 - 2026 PICO. All rights reserved.
+
+  Licensed under the Apache License, Version 2.0 (the "License");
+  you may not use this file except in compliance with the License.
+  You may obtain a copy of the License at
+
+      http://www.apache.org/licenses/LICENSE-2.0
+
+  Unless required by applicable law or agreed to in writing, software
+  distributed under the License is distributed on an "AS IS" BASIS,
+  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  See the License for the specific language governing permissions and
+  limitations under the License.
+-->
+<resources>
+    <string name="sui_sample_birthday_label">Fødselsdag</string>
+    <string name="sui_sample_cancel">Avbryt</string>
+    <string name="sui_sample_common_empty_description">Ingen komponenter å vise</string>
+    <string name="sui_sample_common_empty_title">Ikke noe innhold</string>
+    <string name="sui_sample_component_usage_coach_mark">Denne appen viser frem vanlige UI-komponenter. Du kan bruke dem direkte i dine egne apper.</string>
+    <string name="sui_sample_component_usage_sample">Fremvisning av SpatialUI-komponenter</string>
+    <string name="sui_sample_confirm">Bekreft</string>
+    <string name="sui_sample_content_detail_page_3d_convert">Konverter til romlig bilde</string>
+    <string name="sui_sample_content_detail_page_immersive_experience">Oppslukende visning</string>
+    <string name="sui_sample_content_detail_page_mark_description">Bare knappene «Zoom inn», «Konverter til romlig bilde» og «Mer» på verktøylinjen er interaktive. Andre kontroller er kun for demonstrasjon.</string>
+    <string name="sui_sample_content_detail_page_mark_interactive_function">Interaktive funksjoner</string>
+    <string name="sui_sample_content_detail_page_more_actions">Mer</string>
+    <string name="sui_sample_content_detail_page_report">Rapportér</string>
+    <string name="sui_sample_content_detail_page_share">Del</string>
+    <string name="sui_sample_content_detail_page_snack_message">Konverterer til romlig bilde …</string>
+    <string name="sui_sample_content_detail_page_zoom_out">Zoom inn</string>
+    <string name="sui_sample_content_detail_page_zoom_ratio">Zoom</string>
+    <string name="sui_sample_date_picker_title">Velg dato</string>
+    <string name="sui_sample_feedback_label_problem_module">Modul</string>
+    <string name="sui_sample_feedback_label_problem_type">Type problem</string>
+    <string name="sui_sample_feedback_placeholder_problem_module_input">Skriv inn navnet på funksjonen eller appen</string>
+    <string name="sui_sample_feedback_problem_type_account">Kontoproblem</string>
+    <string name="sui_sample_feedback_problem_type_community">Fellesskapsfunksjoner</string>
+    <string name="sui_sample_feedback_problem_type_suggestion">Forslag</string>
+    <string name="sui_sample_feedback_problem_type_traffic">Trafikkproblem</string>
+    <string name="sui_sample_follow">Følg</string>
+    <string name="sui_sample_follow_list_tab_follow_mutual">Gjensidige følgere</string>
+    <string name="sui_sample_follow_list_tab_followers">Følgere</string>
+    <string name="sui_sample_follow_list_tab_following">Følger</string>
+    <string name="sui_sample_follow_list_tab_recommended">Foreslått</string>
+    <string name="sui_sample_font_size_desc">Juster skriftstørrelsen i appen med glidebryteren.</string>
+    <string name="sui_sample_font_size_label">Skriftstørrelse</string>
+    <string name="sui_sample_font_size_large">Stor</string>
+    <string name="sui_sample_font_size_small">Liten</string>
+    <string name="sui_sample_function_settings">Funksjoner</string>
+    <string name="sui_sample_have_guess">Foreslått for deg</string>
+    <string name="sui_sample_i_known">Skjønner</string>
+    <string name="sui_sample_juvenile_mode_desc">Denne modusen gir et utvalg av pedagogisk innhold. Funksjoner som å gi gaver og påfylling blir deaktivert. Bruken er begrenset til 40 minutter per dag, og appen er ikke tilgjengelig mellom kl. 22.00 og 06.00.</string>
+    <string name="sui_sample_juvenile_mode_label">Foreldrekontroll</string>
+    <string name="sui_sample_juvenile_mode_title">Slå på foreldrekontroll</string>
+    <string name="sui_sample_nav_item_about">Om</string>
+    <string name="sui_sample_nav_item_browser_history">Logg</string>
+    <string name="sui_sample_nav_item_download_history">Nedlastinger</string>
+    <string name="sui_sample_nav_item_feedback">Tilbakemelding</string>
+    <string name="sui_sample_nav_item_follow_list">Forbindelser</string>
+    <string name="sui_sample_nav_item_legal_notice">Juridisk</string>
+    <string name="sui_sample_nav_item_preference_analysis">Innholdsinnstillinger</string>
+    <string name="sui_sample_nav_item_setting">Generelle innstillinger</string>
+    <string name="sui_sample_phone_number_label">Telefonnummer</string>
+    <string name="sui_sample_privacy_policy">Personvernerklæring</string>
+    <string name="sui_sample_recommended">Fremhevet</string>
+    <string name="sui_sample_recommended_apps">Anbefalt</string>
+    <string name="sui_sample_search">Søk</string>
+    <string name="sui_sample_search_category_classic_games">Klassiske spill</string>
+    <string name="sui_sample_search_category_movie_explanation">Filmkategorier</string>
+    <string name="sui_sample_search_category_travel_guide">Reiseguider</string>
+    <string name="sui_sample_search_keyword_developer_platform">Utviklerplattform</string>
+    <string name="sui_sample_search_keyword_national_day_hot_activity">Populære arrangementer</string>
+    <string name="sui_sample_search_keyword_national_day_niche_tourist_attractions">Reisetips</string>
+    <string name="sui_sample_search_keyword_pico_new_gameplay">Nytt på PICO</string>
+    <string name="sui_sample_search_result">Søkeresultater</string>
+    <string name="sui_sample_search_suggestion_design_guide">Designretningslinjer</string>
+    <string name="sui_sample_search_suggestion_mom_retired_study_abroad">Utforsk XR-apper</string>
+    <string name="sui_sample_search_suggestion_spatial_ui_tutorial">Veiledninger for SpatialUI-komponenter</string>
+    <string name="sui_sample_storage_space_label">Lagringsplass</string>
+    <string name="sui_sample_storage_usage_desc">Nedlastinger: 36,8 GB, buffer: 495,9 MB</string>
+    <string name="sui_sample_submit">Send inn</string>
+    <string name="sui_sample_user_center">Meg</string>
+    <string name="sui_sample_user_name_placeholder">Brukernavn</string>
+    <string name="sui_sample_feedback_question_description">Beskrivelse</string>
+</resources>
