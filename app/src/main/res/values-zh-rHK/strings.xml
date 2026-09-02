@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!--
+  Copyright 2025 - 2026 PICO. All rights reserved.
+
+  Licensed under the Apache License, Version 2.0 (the "License");
+  you may not use this file except in compliance with the License.
+  You may obtain a copy of the License at
+
+      http://www.apache.org/licenses/LICENSE-2.0
+
+  Unless required by applicable law or agreed to in writing, software
+  distributed under the License is distributed on an "AS IS" BASIS,
+  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  See the License for the specific language governing permissions and
+  limitations under the License.
+-->
+<resources>
+    <string name="sui_sample_birthday_label">生日</string>
+    <string name="sui_sample_cancel">取消</string>
+    <string name="sui_sample_common_empty_description">無可顯示元件</string>
+    <string name="sui_sample_common_empty_title">沒有內容</string>
+    <string name="sui_sample_component_usage_coach_mark">此應用程式展示常見的 UI 元件。您可以直接套用至自己的應用程式。</string>
+    <string name="sui_sample_component_usage_sample">SpatialUI 元件展示</string>
+    <string name="sui_sample_confirm">確認</string>
+    <string name="sui_sample_content_detail_page_3d_convert">轉換為空間相片</string>
+    <string name="sui_sample_content_detail_page_immersive_experience">身臨其境效果</string>
+    <string name="sui_sample_content_detail_page_mark_description">工具列上只有「放大」、「轉換為空間照片」和「更多」按鈕可以互動，其他控制項僅作展示。</string>
+    <string name="sui_sample_content_detail_page_mark_interactive_function">互動功能</string>
+    <string name="sui_sample_content_detail_page_more_actions">更多</string>
+    <string name="sui_sample_content_detail_page_report">舉報</string>
+    <string name="sui_sample_content_detail_page_share">分享</string>
+    <string name="sui_sample_content_detail_page_snack_message">正在轉換為空間相片...</string>
+    <string name="sui_sample_content_detail_page_zoom_out">放大</string>
+    <string name="sui_sample_content_detail_page_zoom_ratio">縮放</string>
+    <string name="sui_sample_date_picker_title">選擇日期</string>
+    <string name="sui_sample_feedback_label_problem_module">模組</string>
+    <string name="sui_sample_feedback_label_problem_type">問題類型</string>
+    <string name="sui_sample_feedback_placeholder_problem_module_input">輸入功能或應用程式名稱</string>
+    <string name="sui_sample_feedback_problem_type_account">帳戶問題</string>
+    <string name="sui_sample_feedback_problem_type_community">社群功能</string>
+    <string name="sui_sample_feedback_problem_type_suggestion">建議</string>
+    <string name="sui_sample_feedback_problem_type_traffic">流量問題</string>
+    <string name="sui_sample_follow">關注</string>
+    <string name="sui_sample_follow_list_tab_follow_mutual">互相關注</string>
+    <string name="sui_sample_follow_list_tab_followers">關注者</string>
+    <string name="sui_sample_follow_list_tab_following">關注中</string>
+    <string name="sui_sample_follow_list_tab_recommended">建議</string>
+    <string name="sui_sample_font_size_desc">通過滑桿調整應用程式的字體大小。</string>
+    <string name="sui_sample_font_size_label">字型大小</string>
+    <string name="sui_sample_font_size_large">大</string>
+    <string name="sui_sample_font_size_small">小</string>
+    <string name="sui_sample_function_settings">功能</string>
+    <string name="sui_sample_have_guess">為您推薦</string>
+    <string name="sui_sample_i_known">知道</string>
+    <string name="sui_sample_juvenile_mode_desc">此模式會提供精選教育內容。送禮和儲值等功能將會停用。每日限用 40 分鐘，晚上 10 時至早上 6 時正期間無法使用應用程式。</string>
+    <string name="sui_sample_juvenile_mode_label">家長控制</string>
+    <string name="sui_sample_juvenile_mode_title">開啟家長控制</string>
+    <string name="sui_sample_nav_item_about">關於</string>
+    <string name="sui_sample_nav_item_browser_history">記錄</string>
+    <string name="sui_sample_nav_item_download_history">下載內容</string>
+    <string name="sui_sample_nav_item_feedback">問題反映</string>
+    <string name="sui_sample_nav_item_follow_list">人脈</string>
+    <string name="sui_sample_nav_item_legal_notice">法律資訊</string>
+    <string name="sui_sample_nav_item_preference_analysis">內容偏好</string>
+    <string name="sui_sample_nav_item_setting">一般設定</string>
+    <string name="sui_sample_phone_number_label">電話號碼</string>
+    <string name="sui_sample_privacy_policy">私隱聲明</string>
+    <string name="sui_sample_recommended">精選</string>
+    <string name="sui_sample_recommended_apps">推薦</string>
+    <string name="sui_sample_search">搜尋</string>
+    <string name="sui_sample_search_category_classic_games">經典遊戲</string>
+    <string name="sui_sample_search_category_movie_explanation">電影解析</string>
+    <string name="sui_sample_search_category_travel_guide">旅遊指南</string>
+    <string name="sui_sample_search_keyword_developer_platform">開發者平台</string>
+    <string name="sui_sample_search_keyword_national_day_hot_activity">熱門活動</string>
+    <string name="sui_sample_search_keyword_national_day_niche_tourist_attractions">旅遊精選</string>
+    <string name="sui_sample_search_keyword_pico_new_gameplay">PICO 新內容</string>
+    <string name="sui_sample_search_result">搜尋結果</string>
+    <string name="sui_sample_search_suggestion_design_guide">設計指引</string>
+    <string name="sui_sample_search_suggestion_mom_retired_study_abroad">探索 XR 應用程式</string>
+    <string name="sui_sample_search_suggestion_spatial_ui_tutorial">SpatialUI 元件教學</string>
+    <string name="sui_sample_storage_space_label">儲存空間</string>
+    <string name="sui_sample_storage_usage_desc">下載內容：36.8GB，快取：495.9MB</string>
+    <string name="sui_sample_submit">提交</string>
+    <string name="sui_sample_user_center">我</string>
+    <string name="sui_sample_user_name_placeholder">用戶名稱</string>
+    <string name="sui_sample_feedback_question_description">描述</string>
+</resources>

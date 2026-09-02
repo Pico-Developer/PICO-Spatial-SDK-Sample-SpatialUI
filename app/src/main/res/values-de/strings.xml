@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!--
+  Copyright 2025 - 2026 PICO. All rights reserved.
+
+  Licensed under the Apache License, Version 2.0 (the "License");
+  you may not use this file except in compliance with the License.
+  You may obtain a copy of the License at
+
+      http://www.apache.org/licenses/LICENSE-2.0
+
+  Unless required by applicable law or agreed to in writing, software
+  distributed under the License is distributed on an "AS IS" BASIS,
+  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  See the License for the specific language governing permissions and
+  limitations under the License.
+-->
+<resources>
+    <string name="sui_sample_birthday_label">Geburtstag</string>
+    <string name="sui_sample_cancel">Abbrechen</string>
+    <string name="sui_sample_common_empty_description">Keine Komponenten zum Anzeigen</string>
+    <string name="sui_sample_common_empty_title">Kein Inhalt</string>
+    <string name="sui_sample_component_usage_coach_mark">Diese App präsentiert gängige UI-Komponenten. Sie können direkt in eigenen Anwendungen verwendet werden.</string>
+    <string name="sui_sample_component_usage_sample">Präsentation von SpatialUI-Komponenten</string>
+    <string name="sui_sample_confirm">Bestätigen</string>
+    <string name="sui_sample_content_detail_page_3d_convert">In räumliches Foto umwandeln</string>
+    <string name="sui_sample_content_detail_page_immersive_experience">Immersive Ansicht</string>
+    <string name="sui_sample_content_detail_page_mark_description">Nur die Schaltflächen „Vergrößern“, „In räumliches Foto umwandeln“ und „Mehr“ in der Symbolleiste sind interaktiv. Die anderen Steuerelemente dienen nur zur Demonstration.</string>
+    <string name="sui_sample_content_detail_page_mark_interactive_function">Interaktive Funktionen</string>
+    <string name="sui_sample_content_detail_page_more_actions">Mehr</string>
+    <string name="sui_sample_content_detail_page_report">Bericht</string>
+    <string name="sui_sample_content_detail_page_share">Teilen</string>
+    <string name="sui_sample_content_detail_page_snack_message">In räumliches Foto umwandeln…</string>
+    <string name="sui_sample_content_detail_page_zoom_out">Vergrößern</string>
+    <string name="sui_sample_content_detail_page_zoom_ratio">Zoom</string>
+    <string name="sui_sample_date_picker_title">Datum auswählen</string>
+    <string name="sui_sample_feedback_label_problem_module">Modul</string>
+    <string name="sui_sample_feedback_label_problem_type">Problemart</string>
+    <string name="sui_sample_feedback_placeholder_problem_module_input">Geben Sie den Funktions- oder App-Namen ein</string>
+    <string name="sui_sample_feedback_problem_type_account">Kontoproblem</string>
+    <string name="sui_sample_feedback_problem_type_community">Community-Funktionen</string>
+    <string name="sui_sample_feedback_problem_type_suggestion">Vorschlag</string>
+    <string name="sui_sample_feedback_problem_type_traffic">Traffic-Problem</string>
+    <string name="sui_sample_follow">Folgen</string>
+    <string name="sui_sample_follow_list_tab_follow_mutual">Gegenseitige Follower</string>
+    <string name="sui_sample_follow_list_tab_followers">Follower</string>
+    <string name="sui_sample_follow_list_tab_following">Folgen</string>
+    <string name="sui_sample_follow_list_tab_recommended">Vorschläge</string>
+    <string name="sui_sample_font_size_desc">Stellen Sie die Schriftgröße der App mithilfe des Schiebereglers ein.</string>
+    <string name="sui_sample_font_size_label">Schriftgröße</string>
+    <string name="sui_sample_font_size_large">Groß</string>
+    <string name="sui_sample_font_size_small">Klein</string>
+    <string name="sui_sample_function_settings">Funktionen</string>
+    <string name="sui_sample_have_guess">Für Sie vorgeschlagen</string>
+    <string name="sui_sample_i_known">Verstanden</string>
+    <string name="sui_sample_juvenile_mode_desc">Dieser Modus bietet eine kuratierte Auswahl an Lerninhalten. Funktionen wie Geschenke und Aufladungen werden deaktiviert. Die Nutzung ist auf 40 Minuten pro Tag begrenzt und die App ist zwischen 22:00 und 6:00 Uhr nicht verfügbar.</string>
+    <string name="sui_sample_juvenile_mode_label">Kindersicherung</string>
+    <string name="sui_sample_juvenile_mode_title">Kindersicherung aktivieren</string>
+    <string name="sui_sample_nav_item_about">Über</string>
+    <string name="sui_sample_nav_item_browser_history">Verlauf</string>
+    <string name="sui_sample_nav_item_download_history">Downloads</string>
+    <string name="sui_sample_nav_item_feedback">Feedback</string>
+    <string name="sui_sample_nav_item_follow_list">Verbindungen</string>
+    <string name="sui_sample_nav_item_legal_notice">Rechtliches</string>
+    <string name="sui_sample_nav_item_preference_analysis">Inhaltspräferenzen</string>
+    <string name="sui_sample_nav_item_setting">Allgemeine Einstellungen</string>
+    <string name="sui_sample_phone_number_label">Telefonnummer</string>
+    <string name="sui_sample_privacy_policy">Datenschutzhinweis</string>
+    <string name="sui_sample_recommended">Vorgestellt</string>
+    <string name="sui_sample_recommended_apps">Empfohlen</string>
+    <string name="sui_sample_search">Suchen</string>
+    <string name="sui_sample_search_category_classic_games">Klassische Spiele</string>
+    <string name="sui_sample_search_category_movie_explanation">Filmanalysen</string>
+    <string name="sui_sample_search_category_travel_guide">Reiseführer</string>
+    <string name="sui_sample_search_keyword_developer_platform">Entwicklerplattform</string>
+    <string name="sui_sample_search_keyword_national_day_hot_activity">Top-Events</string>
+    <string name="sui_sample_search_keyword_national_day_niche_tourist_attractions">Reiseempfehlungen</string>
+    <string name="sui_sample_search_keyword_pico_new_gameplay">Neu bei PICO</string>
+    <string name="sui_sample_search_result">Suchergebnisse</string>
+    <string name="sui_sample_search_suggestion_design_guide">Design-Richtlinien</string>
+    <string name="sui_sample_search_suggestion_mom_retired_study_abroad">XR-Apps entdecken</string>
+    <string name="sui_sample_search_suggestion_spatial_ui_tutorial">Tutorials für SpatialUI-Komponenten</string>
+    <string name="sui_sample_storage_space_label">Speicher</string>
+    <string name="sui_sample_storage_usage_desc">Downloads: 36,8 GB, Cache: 495,9 MB</string>
+    <string name="sui_sample_submit">Absenden</string>
+    <string name="sui_sample_user_center">Ich</string>
+    <string name="sui_sample_user_name_placeholder">Benutzername</string>
+    <string name="sui_sample_feedback_question_description">Beschreibung</string>
+</resources>

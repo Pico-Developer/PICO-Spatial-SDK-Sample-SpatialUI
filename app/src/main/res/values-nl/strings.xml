@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!--
+  Copyright 2025 - 2026 PICO. All rights reserved.
+
+  Licensed under the Apache License, Version 2.0 (the "License");
+  you may not use this file except in compliance with the License.
+  You may obtain a copy of the License at
+
+      http://www.apache.org/licenses/LICENSE-2.0
+
+  Unless required by applicable law or agreed to in writing, software
+  distributed under the License is distributed on an "AS IS" BASIS,
+  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  See the License for the specific language governing permissions and
+  limitations under the License.
+-->
+<resources>
+    <string name="sui_sample_birthday_label">Geboortedatum</string>
+    <string name="sui_sample_cancel">Annuleren</string>
+    <string name="sui_sample_common_empty_description">Geen componenten om weer te geven</string>
+    <string name="sui_sample_common_empty_title">Geen content</string>
+    <string name="sui_sample_component_usage_coach_mark">Deze app toont veelgebruikte UI-componenten. Je kunt ze direct in je eigen apps gebruiken.</string>
+    <string name="sui_sample_component_usage_sample">Presentatie van SpatialUI-componenten</string>
+    <string name="sui_sample_confirm">Bevestigen</string>
+    <string name="sui_sample_content_detail_page_3d_convert">Converteren naar ruimtelijke foto</string>
+    <string name="sui_sample_content_detail_page_immersive_experience">Meeslepende weergave</string>
+    <string name="sui_sample_content_detail_page_mark_description">Alleen de knoppen \'Inzoomen\', \'Omzetten naar ruimtelijke foto\' en \'Meer\' in de werkbalk zijn interactief. De andere bedieningselementen zijn alleen voor demonstratie.</string>
+    <string name="sui_sample_content_detail_page_mark_interactive_function">Interactieve functies</string>
+    <string name="sui_sample_content_detail_page_more_actions">Meer</string>
+    <string name="sui_sample_content_detail_page_report">Melden</string>
+    <string name="sui_sample_content_detail_page_share">Delen</string>
+    <string name="sui_sample_content_detail_page_snack_message">Converteren naar ruimtelijke foto...</string>
+    <string name="sui_sample_content_detail_page_zoom_out">Inzoomen</string>
+    <string name="sui_sample_content_detail_page_zoom_ratio">Zoom</string>
+    <string name="sui_sample_date_picker_title">Datum selecteren</string>
+    <string name="sui_sample_feedback_label_problem_module">Module</string>
+    <string name="sui_sample_feedback_label_problem_type">Probleemtype</string>
+    <string name="sui_sample_feedback_placeholder_problem_module_input">Voer de functie- of appnaam in</string>
+    <string name="sui_sample_feedback_problem_type_account">Accountprobleem</string>
+    <string name="sui_sample_feedback_problem_type_community">Communityfuncties</string>
+    <string name="sui_sample_feedback_problem_type_suggestion">Suggestie</string>
+    <string name="sui_sample_feedback_problem_type_traffic">Verkeersprobleem</string>
+    <string name="sui_sample_follow">Volgen</string>
+    <string name="sui_sample_follow_list_tab_follow_mutual">Wederzijdse volgers</string>
+    <string name="sui_sample_follow_list_tab_followers">Volgers</string>
+    <string name="sui_sample_follow_list_tab_following">Volgend</string>
+    <string name="sui_sample_follow_list_tab_recommended">Voorgesteld</string>
+    <string name="sui_sample_font_size_desc">Pas de lettergrootte van de app aan met de schuifregelaar.</string>
+    <string name="sui_sample_font_size_label">Lettergrootte</string>
+    <string name="sui_sample_font_size_large">Groot</string>
+    <string name="sui_sample_font_size_small">Klein</string>
+    <string name="sui_sample_function_settings">Functies</string>
+    <string name="sui_sample_have_guess">Voorgesteld voor jou</string>
+    <string name="sui_sample_i_known">Begrepen</string>
+    <string name="sui_sample_juvenile_mode_desc">In deze modus heb je toegang tot een zorgvuldig samengestelde selectie educatieve content. Functies zoals cadeaus geven en opwaarderen zijn uitgeschakeld. Je kunt de app maximaal 40 minuten per dag gebruiken en tussen 22.00 en 6.00 uur is de app niet beschikbaar.</string>
+    <string name="sui_sample_juvenile_mode_label">Ouderlijk toezicht</string>
+    <string name="sui_sample_juvenile_mode_title">Ouderlijk toezicht inschakelen</string>
+    <string name="sui_sample_nav_item_about">Over</string>
+    <string name="sui_sample_nav_item_browser_history">Geschiedenis</string>
+    <string name="sui_sample_nav_item_download_history">Downloads</string>
+    <string name="sui_sample_nav_item_feedback">Feedback</string>
+    <string name="sui_sample_nav_item_follow_list">Connecties</string>
+    <string name="sui_sample_nav_item_legal_notice">Juridisch</string>
+    <string name="sui_sample_nav_item_preference_analysis">Contentvoorkeuren</string>
+    <string name="sui_sample_nav_item_setting">Algemene instellingen</string>
+    <string name="sui_sample_phone_number_label">Telefoonnummer</string>
+    <string name="sui_sample_privacy_policy">Privacyverklaring</string>
+    <string name="sui_sample_recommended">Uitgelicht</string>
+    <string name="sui_sample_recommended_apps">Aanbevolen</string>
+    <string name="sui_sample_search">Zoeken</string>
+    <string name="sui_sample_search_category_classic_games">Klassieke games</string>
+    <string name="sui_sample_search_category_movie_explanation">Filmbesprekingen</string>
+    <string name="sui_sample_search_category_travel_guide">Reisgidsen</string>
+    <string name="sui_sample_search_keyword_developer_platform">Platform voor ontwikkelaars</string>
+    <string name="sui_sample_search_keyword_national_day_hot_activity">Topevenementen</string>
+    <string name="sui_sample_search_keyword_national_day_niche_tourist_attractions">Reisaanbevelingen</string>
+    <string name="sui_sample_search_keyword_pico_new_gameplay">Nieuw bij PICO</string>
+    <string name="sui_sample_search_result">Zoekresultaten</string>
+    <string name="sui_sample_search_suggestion_design_guide">Ontwerprichtlijnen</string>
+    <string name="sui_sample_search_suggestion_mom_retired_study_abroad">XR-apps verkennen</string>
+    <string name="sui_sample_search_suggestion_spatial_ui_tutorial">Tutorials voor SpatialUI-componenten</string>
+    <string name="sui_sample_storage_space_label">Opslag</string>
+    <string name="sui_sample_storage_usage_desc">Downloads: 36,8 GB, Cache: 495,9 MB</string>
+    <string name="sui_sample_submit">Versturen</string>
+    <string name="sui_sample_user_center">Ik</string>
+    <string name="sui_sample_user_name_placeholder">Gebruikersnaam</string>
+    <string name="sui_sample_feedback_question_description">Omschrijving</string>
+</resources>

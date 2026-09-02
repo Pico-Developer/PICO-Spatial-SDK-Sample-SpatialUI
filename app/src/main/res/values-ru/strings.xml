@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!--
+  Copyright 2025 - 2026 PICO. All rights reserved.
+
+  Licensed under the Apache License, Version 2.0 (the "License");
+  you may not use this file except in compliance with the License.
+  You may obtain a copy of the License at
+
+      http://www.apache.org/licenses/LICENSE-2.0
+
+  Unless required by applicable law or agreed to in writing, software
+  distributed under the License is distributed on an "AS IS" BASIS,
+  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  See the License for the specific language governing permissions and
+  limitations under the License.
+-->
+<resources>
+    <string name="sui_sample_birthday_label">Дата рождения</string>
+    <string name="sui_sample_cancel">Отмена</string>
+    <string name="sui_sample_common_empty_description">Нет компонентов для отображения</string>
+    <string name="sui_sample_common_empty_title">Нет контента</string>
+    <string name="sui_sample_component_usage_coach_mark">В этом приложении демонстрируются популярные компоненты интерфейса. Вы можете использовать их напрямую в своих приложениях.</string>
+    <string name="sui_sample_component_usage_sample">Демонстрация компонентов SpatialUI</string>
+    <string name="sui_sample_confirm">Подтвердить</string>
+    <string name="sui_sample_content_detail_page_3d_convert">Преобразовать в пространственное фото</string>
+    <string name="sui_sample_content_detail_page_immersive_experience">Иммерсивный режим</string>
+    <string name="sui_sample_content_detail_page_mark_description">На панели инструментов только кнопки «Приблизить», «Преобразовать в пространственное фото» и «Еще» являются интерактивными. Остальные элементы управления отображаются исключительно для демонстрации.</string>
+    <string name="sui_sample_content_detail_page_mark_interactive_function">Интерактивные функции</string>
+    <string name="sui_sample_content_detail_page_more_actions">Еще</string>
+    <string name="sui_sample_content_detail_page_report">Жалоба</string>
+    <string name="sui_sample_content_detail_page_share">Поделиться</string>
+    <string name="sui_sample_content_detail_page_snack_message">Преобразование в пространственное фото...</string>
+    <string name="sui_sample_content_detail_page_zoom_out">Приблизить</string>
+    <string name="sui_sample_content_detail_page_zoom_ratio">Масштаб</string>
+    <string name="sui_sample_date_picker_title">Выбор даты</string>
+    <string name="sui_sample_feedback_label_problem_module">Модуль</string>
+    <string name="sui_sample_feedback_label_problem_type">Тип проблемы</string>
+    <string name="sui_sample_feedback_placeholder_problem_module_input">Введите название функции или приложения</string>
+    <string name="sui_sample_feedback_problem_type_account">Проблема с учетной записью</string>
+    <string name="sui_sample_feedback_problem_type_community">Функции сообщества</string>
+    <string name="sui_sample_feedback_problem_type_suggestion">Предложение</string>
+    <string name="sui_sample_feedback_problem_type_traffic">Проблема с трафиком</string>
+    <string name="sui_sample_follow">Подписаться</string>
+    <string name="sui_sample_follow_list_tab_follow_mutual">Взаимные подписчики</string>
+    <string name="sui_sample_follow_list_tab_followers">Подписчики</string>
+    <string name="sui_sample_follow_list_tab_following">Подписки</string>
+    <string name="sui_sample_follow_list_tab_recommended">Рекомендуемые</string>
+    <string name="sui_sample_font_size_desc">Настройте размер шрифта в приложении с помощью ползунка.</string>
+    <string name="sui_sample_font_size_label">Размер шрифта</string>
+    <string name="sui_sample_font_size_large">Большой</string>
+    <string name="sui_sample_font_size_small">Маленький</string>
+    <string name="sui_sample_function_settings">Функции</string>
+    <string name="sui_sample_have_guess">Подборка для вас</string>
+    <string name="sui_sample_i_known">Понятно</string>
+    <string name="sui_sample_juvenile_mode_desc">Этот режим предлагает тщательно отобранный образовательный контент. Функции отправки подарков и пополнения баланса будут отключены. Использование ограничено 40 минутами в день, приложение недоступно с 22:00 до 6:00.</string>
+    <string name="sui_sample_juvenile_mode_label">Родительский контроль</string>
+    <string name="sui_sample_juvenile_mode_title">Включение родительского контроля</string>
+    <string name="sui_sample_nav_item_about">Сведения</string>
+    <string name="sui_sample_nav_item_browser_history">История</string>
+    <string name="sui_sample_nav_item_download_history">Скачивания</string>
+    <string name="sui_sample_nav_item_feedback">Обратная связь</string>
+    <string name="sui_sample_nav_item_follow_list">Связи</string>
+    <string name="sui_sample_nav_item_legal_notice">Юридическая инф.</string>
+    <string name="sui_sample_nav_item_preference_analysis">Параметры контента</string>
+    <string name="sui_sample_nav_item_setting">Общие настройки</string>
+    <string name="sui_sample_phone_number_label">Номер телефона</string>
+    <string name="sui_sample_privacy_policy">Уведомление о конфиденциальности</string>
+    <string name="sui_sample_recommended">Избранное</string>
+    <string name="sui_sample_recommended_apps">Рекомендации</string>
+    <string name="sui_sample_search">Поиск</string>
+    <string name="sui_sample_search_category_classic_games">Классические игры</string>
+    <string name="sui_sample_search_category_movie_explanation">Разбор фильмов</string>
+    <string name="sui_sample_search_category_travel_guide">Советы туристам</string>
+    <string name="sui_sample_search_keyword_developer_platform">Платформа разработчиков</string>
+    <string name="sui_sample_search_keyword_national_day_hot_activity">Главные события</string>
+    <string name="sui_sample_search_keyword_national_day_niche_tourist_attractions">Туристические направления</string>
+    <string name="sui_sample_search_keyword_pico_new_gameplay">Новое в PICO</string>
+    <string name="sui_sample_search_result">Результаты поиска</string>
+    <string name="sui_sample_search_suggestion_design_guide">Рекомендации по дизайну</string>
+    <string name="sui_sample_search_suggestion_mom_retired_study_abroad">Обзор XR-приложений</string>
+    <string name="sui_sample_search_suggestion_spatial_ui_tutorial">Обучение по компонентам SpatialUI</string>
+    <string name="sui_sample_storage_space_label">Хранилище</string>
+    <string name="sui_sample_storage_usage_desc">Скачивания: 36,8 ГБ, кэш: 495,9 МБ</string>
+    <string name="sui_sample_submit">Отправить</string>
+    <string name="sui_sample_user_center">Я</string>
+    <string name="sui_sample_user_name_placeholder">Имя пользователя</string>
+    <string name="sui_sample_feedback_question_description">Описание</string>
+</resources>
