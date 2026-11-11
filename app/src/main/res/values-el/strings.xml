@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!--
+  Copyright 2025 - 2026 PICO. All rights reserved.
+
+  Licensed under the Apache License, Version 2.0 (the "License");
+  you may not use this file except in compliance with the License.
+  You may obtain a copy of the License at
+
+      http://www.apache.org/licenses/LICENSE-2.0
+
+  Unless required by applicable law or agreed to in writing, software
+  distributed under the License is distributed on an "AS IS" BASIS,
+  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  See the License for the specific language governing permissions and
+  limitations under the License.
+-->
+<resources>
+    <string name="sui_sample_birthday_label">Ημερομηνία γέννησης</string>
+    <string name="sui_sample_cancel">Ακύρωση</string>
+    <string name="sui_sample_common_empty_description">Δεν υπάρχουν στοιχεία για εμφάνιση</string>
+    <string name="sui_sample_common_empty_title">Δεν υπάρχει περιεχόμενο</string>
+    <string name="sui_sample_component_usage_coach_mark">Αυτή η εφαρμογή παρουσιάζει κοινά στοιχεία περιβάλλοντος χρήστη. Μπορείτε να τα χρησιμοποιήσετε απευθείας στις δικές σας εφαρμογές.</string>
+    <string name="sui_sample_component_usage_sample">Παρουσίαση στοιχείων SpatialUI</string>
+    <string name="sui_sample_confirm">Επιβεβαίωση</string>
+    <string name="sui_sample_content_detail_page_3d_convert">Μετατροπή σε χωρική φωτογραφία</string>
+    <string name="sui_sample_content_detail_page_immersive_experience">Καθηλωτική προβολή</string>
+    <string name="sui_sample_content_detail_page_mark_description">Μόνο τα κουμπιά \"Μεγέθυνση\", \"Μετατροπή σε χωρική φωτογραφία\" και \"Περισσότερα\" στη γραμμή εργαλείων είναι διαδραστικά. Τα υπόλοιπα στοιχεία ελέγχου προορίζονται μόνο για επίδειξη.</string>
+    <string name="sui_sample_content_detail_page_mark_interactive_function">Διαδραστικές δυνατότητες</string>
+    <string name="sui_sample_content_detail_page_more_actions">Περισσότερα</string>
+    <string name="sui_sample_content_detail_page_report">Αναφορά</string>
+    <string name="sui_sample_content_detail_page_share">Κοινοποίηση</string>
+    <string name="sui_sample_content_detail_page_snack_message">Μετατροπή σε χωρική φωτογραφία...</string>
+    <string name="sui_sample_content_detail_page_zoom_out">Μεγέθυνση</string>
+    <string name="sui_sample_content_detail_page_zoom_ratio">Ζουμ</string>
+    <string name="sui_sample_date_picker_title">Επιλογή ημερομηνίας</string>
+    <string name="sui_sample_feedback_label_problem_module">Ενότητα</string>
+    <string name="sui_sample_feedback_label_problem_type">Τύπος προβλήματος</string>
+    <string name="sui_sample_feedback_placeholder_problem_module_input">Εισαγάγετε το όνομα της δυνατότητας ή της εφαρμογής</string>
+    <string name="sui_sample_feedback_problem_type_account">Πρόβλημα λογαριασμού</string>
+    <string name="sui_sample_feedback_problem_type_community">Δυνατότητες κοινότητας</string>
+    <string name="sui_sample_feedback_problem_type_suggestion">Πρόταση</string>
+    <string name="sui_sample_feedback_problem_type_traffic">Πρόβλημα κυκλοφορίας</string>
+    <string name="sui_sample_follow">Ακολούθηση</string>
+    <string name="sui_sample_follow_list_tab_follow_mutual">Κοινοί</string>
+    <string name="sui_sample_follow_list_tab_followers">Ακόλουθοι</string>
+    <string name="sui_sample_follow_list_tab_following">Ακολουθεί</string>
+    <string name="sui_sample_follow_list_tab_recommended">Προτεινόμενα</string>
+    <string name="sui_sample_font_size_desc">Προσαρμόστε το μέγεθος γραμματοσειράς της εφαρμογής με το ρυθμιστικό.</string>
+    <string name="sui_sample_font_size_label">Μέγεθος γραμματοσειράς</string>
+    <string name="sui_sample_font_size_large">Μεγάλο</string>
+    <string name="sui_sample_font_size_small">Μικρό</string>
+    <string name="sui_sample_function_settings">Δυνατότητες</string>
+    <string name="sui_sample_have_guess">Προτεινόμενα για εσάς</string>
+    <string name="sui_sample_i_known">Εντάξει</string>
+    <string name="sui_sample_juvenile_mode_desc">Αυτή η λειτουργία προσφέρει επιλεγμένο εκπαιδευτικό περιεχόμενο. Δυνατότητες όπως δώρα και συμπλήρωση θα απενεργοποιηθούν. Η χρήση περιορίζεται σε 40 λεπτά την ημέρα και η εφαρμογή δεν θα είναι διαθέσιμη από τις 22:00 έως τις 06:00.</string>
+    <string name="sui_sample_juvenile_mode_label">Γονικός έλεγχος</string>
+    <string name="sui_sample_juvenile_mode_title">Ενεργοποίηση γονικού ελέγχου</string>
+    <string name="sui_sample_nav_item_about">Πληροφορίες</string>
+    <string name="sui_sample_nav_item_browser_history">Ιστορικό</string>
+    <string name="sui_sample_nav_item_download_history">Στοιχεία λήψης</string>
+    <string name="sui_sample_nav_item_feedback">Σχόλια</string>
+    <string name="sui_sample_nav_item_follow_list">Συνδέσεις</string>
+    <string name="sui_sample_nav_item_legal_notice">Νομικές πληροφορίες</string>
+    <string name="sui_sample_nav_item_preference_analysis">Προτιμήσεις περιεχομένου</string>
+    <string name="sui_sample_nav_item_setting">Γενικές ρυθμίσεις</string>
+    <string name="sui_sample_phone_number_label">Αριθμός τηλεφώνου</string>
+    <string name="sui_sample_privacy_policy">Ειδοποίηση απορρήτου</string>
+    <string name="sui_sample_recommended">Επιλεγμένα</string>
+    <string name="sui_sample_recommended_apps">Προτεινόμενα</string>
+    <string name="sui_sample_search">Αναζήτηση</string>
+    <string name="sui_sample_search_category_classic_games">Κλασικά παιχνίδια</string>
+    <string name="sui_sample_search_category_movie_explanation">Αναλύσεις ταινιών</string>
+    <string name="sui_sample_search_category_travel_guide">Ταξιδιωτικοί οδηγοί</string>
+    <string name="sui_sample_search_keyword_developer_platform">Πλατφόρμα προγραμματιστών</string>
+    <string name="sui_sample_search_keyword_national_day_hot_activity">Κορυφαίες εκδηλώσεις</string>
+    <string name="sui_sample_search_keyword_national_day_niche_tourist_attractions">Ταξιδιωτικές επιλογές</string>
+    <string name="sui_sample_search_keyword_pico_new_gameplay">Νέο στο PICO</string>
+    <string name="sui_sample_search_result">Αποτελέσματα αναζήτησης</string>
+    <string name="sui_sample_search_suggestion_design_guide">Οδηγίες σχεδίασης</string>
+    <string name="sui_sample_search_suggestion_mom_retired_study_abroad">Εξερεύνηση εφαρμογών XR</string>
+    <string name="sui_sample_search_suggestion_spatial_ui_tutorial">Μαθήματα στοιχείων SpatialUI</string>
+    <string name="sui_sample_storage_space_label">Χώρος αποθήκευσης</string>
+    <string name="sui_sample_storage_usage_desc">Στοιχεία λήψης: 36,8 GB, Cache: 495,9 MB</string>
+    <string name="sui_sample_submit">Υποβολή</string>
+    <string name="sui_sample_user_center">Εγώ</string>
+    <string name="sui_sample_user_name_placeholder">Όνομα χρήστη</string>
+    <string name="sui_sample_feedback_question_description">Περιγραφή</string>
+</resources>

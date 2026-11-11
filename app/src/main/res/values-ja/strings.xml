@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!--
+  Copyright 2025 - 2026 PICO. All rights reserved.
+
+  Licensed under the Apache License, Version 2.0 (the "License");
+  you may not use this file except in compliance with the License.
+  You may obtain a copy of the License at
+
+      http://www.apache.org/licenses/LICENSE-2.0
+
+  Unless required by applicable law or agreed to in writing, software
+  distributed under the License is distributed on an "AS IS" BASIS,
+  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  See the License for the specific language governing permissions and
+  limitations under the License.
+-->
+<resources>
+    <string name="sui_sample_birthday_label">生年月日</string>
+    <string name="sui_sample_cancel">キャンセル</string>
+    <string name="sui_sample_common_empty_description">表示できるコンポーネントがありません</string>
+    <string name="sui_sample_common_empty_title">コンテンツがありません</string>
+    <string name="sui_sample_component_usage_coach_mark">このアプリでは、一般的なUIコンポーネントを紹介しています。これらのコンポーネントを、自分のアプリにそのまま適用できます。</string>
+    <string name="sui_sample_component_usage_sample">SpatialUIコンポーネントショーケース</string>
+    <string name="sui_sample_confirm">確定</string>
+    <string name="sui_sample_content_detail_page_3d_convert">空間型写真に変換</string>
+    <string name="sui_sample_content_detail_page_immersive_experience">イマーシブビュー</string>
+    <string name="sui_sample_content_detail_page_mark_description">ツールバー内で操作できるのは、「ズームイン」「空間型写真に変換」「その他」ボタンのみです。その他のコントロールはデモ用です。</string>
+    <string name="sui_sample_content_detail_page_mark_interactive_function">インタラクティブ機能</string>
+    <string name="sui_sample_content_detail_page_more_actions">その他</string>
+    <string name="sui_sample_content_detail_page_report">報告</string>
+    <string name="sui_sample_content_detail_page_share">共有</string>
+    <string name="sui_sample_content_detail_page_snack_message">空間型写真に変換しています...</string>
+    <string name="sui_sample_content_detail_page_zoom_out">ズームイン</string>
+    <string name="sui_sample_content_detail_page_zoom_ratio">ズーム</string>
+    <string name="sui_sample_date_picker_title">日付を選択</string>
+    <string name="sui_sample_feedback_label_problem_module">モジュール</string>
+    <string name="sui_sample_feedback_label_problem_type">問題の種類</string>
+    <string name="sui_sample_feedback_placeholder_problem_module_input">機能名またはアプリ名を入力</string>
+    <string name="sui_sample_feedback_problem_type_account">アカウントの問題</string>
+    <string name="sui_sample_feedback_problem_type_community">コミュニティ機能</string>
+    <string name="sui_sample_feedback_problem_type_suggestion">提案</string>
+    <string name="sui_sample_feedback_problem_type_traffic">トラフィックの問題</string>
+    <string name="sui_sample_follow">フォロー</string>
+    <string name="sui_sample_follow_list_tab_follow_mutual">相互フォロー</string>
+    <string name="sui_sample_follow_list_tab_followers">フォロワー</string>
+    <string name="sui_sample_follow_list_tab_following">フォロー中</string>
+    <string name="sui_sample_follow_list_tab_recommended">おすすめ</string>
+    <string name="sui_sample_font_size_desc">スライダーを使用してアプリの文字サイズを調整します。</string>
+    <string name="sui_sample_font_size_label">フォントサイズ</string>
+    <string name="sui_sample_font_size_large">大</string>
+    <string name="sui_sample_font_size_small">小</string>
+    <string name="sui_sample_function_settings">機能</string>
+    <string name="sui_sample_have_guess">あなたにおすすめ</string>
+    <string name="sui_sample_i_known">了解</string>
+    <string name="sui_sample_juvenile_mode_desc">このモードでは、厳選された教育コンテンツのみが表示されます。ギフトやチャージなどの機能は無効化されます。利用時間は1日40分に制限され、アプリは午後10時から午前6時まで利用できなくなります。</string>
+    <string name="sui_sample_juvenile_mode_label">ペアレンタルコントロール</string>
+    <string name="sui_sample_juvenile_mode_title">ペアレンタルコントロールをオンにする</string>
+    <string name="sui_sample_nav_item_about">情報</string>
+    <string name="sui_sample_nav_item_browser_history">履歴</string>
+    <string name="sui_sample_nav_item_download_history">ダウンロード</string>
+    <string name="sui_sample_nav_item_feedback">フィードバック</string>
+    <string name="sui_sample_nav_item_follow_list">つながり</string>
+    <string name="sui_sample_nav_item_legal_notice">法務情報</string>
+    <string name="sui_sample_nav_item_preference_analysis">コンテンツ設定</string>
+    <string name="sui_sample_nav_item_setting">一般設定</string>
+    <string name="sui_sample_phone_number_label">電話番号</string>
+    <string name="sui_sample_privacy_policy">プライバシーに関する注意事項</string>
+    <string name="sui_sample_recommended">おすすめ</string>
+    <string name="sui_sample_recommended_apps">おすすめ</string>
+    <string name="sui_sample_search">検索</string>
+    <string name="sui_sample_search_category_classic_games">クラシックゲーム</string>
+    <string name="sui_sample_search_category_movie_explanation">映画解説</string>
+    <string name="sui_sample_search_category_travel_guide">旅行ガイド</string>
+    <string name="sui_sample_search_keyword_developer_platform">開発者プラットフォーム</string>
+    <string name="sui_sample_search_keyword_national_day_hot_activity">人気イベント</string>
+    <string name="sui_sample_search_keyword_national_day_niche_tourist_attractions">旅行おすすめ</string>
+    <string name="sui_sample_search_keyword_pico_new_gameplay">PICOの新着</string>
+    <string name="sui_sample_search_result">検索結果</string>
+    <string name="sui_sample_search_suggestion_design_guide">デザインガイドライン</string>
+    <string name="sui_sample_search_suggestion_mom_retired_study_abroad">XRアプリを探す</string>
+    <string name="sui_sample_search_suggestion_spatial_ui_tutorial">SpatialUIコンポーネントチュートリアル</string>
+    <string name="sui_sample_storage_space_label">ストレージ</string>
+    <string name="sui_sample_storage_usage_desc">ダウンロード：36.8GB、キャッシュ：495.9MB</string>
+    <string name="sui_sample_submit">送信</string>
+    <string name="sui_sample_user_center">マイページ</string>
+    <string name="sui_sample_user_name_placeholder">ユーザー名</string>
+    <string name="sui_sample_feedback_question_description">説明</string>
+</resources>

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!--
+  Copyright 2025 - 2026 PICO. All rights reserved.
+
+  Licensed under the Apache License, Version 2.0 (the "License");
+  you may not use this file except in compliance with the License.
+  You may obtain a copy of the License at
+
+      http://www.apache.org/licenses/LICENSE-2.0
+
+  Unless required by applicable law or agreed to in writing, software
+  distributed under the License is distributed on an "AS IS" BASIS,
+  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  See the License for the specific language governing permissions and
+  limitations under the License.
+-->
+<resources>
+    <string name="sui_sample_birthday_label">Syntymäpäivä</string>
+    <string name="sui_sample_cancel">Peruuta</string>
+    <string name="sui_sample_common_empty_description">Ei näytettäviä komponentteja.</string>
+    <string name="sui_sample_common_empty_title">Ei sisältöä</string>
+    <string name="sui_sample_component_usage_coach_mark">Tämä sovellus esittelee yleisiä käyttöliittymäkomponentteja. Voit ottaa niitä suoraan käyttöön omissa sovelluksissasi.</string>
+    <string name="sui_sample_component_usage_sample">SpatialUI-komponenttien esittely</string>
+    <string name="sui_sample_confirm">Vahvista</string>
+    <string name="sui_sample_content_detail_page_3d_convert">Muunna tilakuvaksi</string>
+    <string name="sui_sample_content_detail_page_immersive_experience">Immersiivinen näkymä</string>
+    <string name="sui_sample_content_detail_page_mark_description">Työkalurivin painikkeista vain ”Lähennä”, ”Muunna tilakuvaksi” ja ”Enemmän” ovat interaktiivisia. Muut ovat vain esittelyä varten.</string>
+    <string name="sui_sample_content_detail_page_mark_interactive_function">Interaktiiviset ominaisuudet</string>
+    <string name="sui_sample_content_detail_page_more_actions">Enemmän</string>
+    <string name="sui_sample_content_detail_page_report">Ilmianna</string>
+    <string name="sui_sample_content_detail_page_share">Jaa</string>
+    <string name="sui_sample_content_detail_page_snack_message">Muunnetaan tilakuvaksi...</string>
+    <string name="sui_sample_content_detail_page_zoom_out">Lähennä</string>
+    <string name="sui_sample_content_detail_page_zoom_ratio">Zoomaus</string>
+    <string name="sui_sample_date_picker_title">Valitse päivämäärä</string>
+    <string name="sui_sample_feedback_label_problem_module">Moduuli</string>
+    <string name="sui_sample_feedback_label_problem_type">Ongelman tyyppi</string>
+    <string name="sui_sample_feedback_placeholder_problem_module_input">Anna ominaisuuden tai sovelluksen nimi</string>
+    <string name="sui_sample_feedback_problem_type_account">Tiliongelma</string>
+    <string name="sui_sample_feedback_problem_type_community">Yhteisön ominaisuudet</string>
+    <string name="sui_sample_feedback_problem_type_suggestion">Ehdotus</string>
+    <string name="sui_sample_feedback_problem_type_traffic">Liikenneongelma</string>
+    <string name="sui_sample_follow">Seuraa</string>
+    <string name="sui_sample_follow_list_tab_follow_mutual">Vastavuoroiset</string>
+    <string name="sui_sample_follow_list_tab_followers">Seuraajat</string>
+    <string name="sui_sample_follow_list_tab_following">Seuratut</string>
+    <string name="sui_sample_follow_list_tab_recommended">Ehdotukset</string>
+    <string name="sui_sample_font_size_desc">Voit säätää sovelluksen fonttikokoa liukusäätimellä.</string>
+    <string name="sui_sample_font_size_label">Fonttikoko</string>
+    <string name="sui_sample_font_size_large">Suuri</string>
+    <string name="sui_sample_font_size_small">Pieni</string>
+    <string name="sui_sample_function_settings">Ominaisuudet</string>
+    <string name="sui_sample_have_guess">Sinulle ehdotetut</string>
+    <string name="sui_sample_i_known">Selvä</string>
+    <string name="sui_sample_juvenile_mode_desc">Tämä tila sisältää valikoidun kokoelman opettavaista sisältöä. Lahjojen antaminen, saldon lisääminen ja muut vastaavat ominaisuudet poistetaan käytöstä. Käyttöaika on rajoitettu 40 minuuttiin päivässä. Sovellus ei ole käytettävissä klo 22.00–6.00.</string>
+    <string name="sui_sample_juvenile_mode_label">Käytönvalvonta</string>
+    <string name="sui_sample_juvenile_mode_title">Ota käytönvalvonta käyttöön</string>
+    <string name="sui_sample_nav_item_about">Tietoja</string>
+    <string name="sui_sample_nav_item_browser_history">Historia</string>
+    <string name="sui_sample_nav_item_download_history">Lataukset</string>
+    <string name="sui_sample_nav_item_feedback">Palaute</string>
+    <string name="sui_sample_nav_item_follow_list">Yhteydet</string>
+    <string name="sui_sample_nav_item_legal_notice">Oikeudelliset tiedot</string>
+    <string name="sui_sample_nav_item_preference_analysis">Sisältöasetukset</string>
+    <string name="sui_sample_nav_item_setting">Yleiset asetukset</string>
+    <string name="sui_sample_phone_number_label">Puhelinnumero</string>
+    <string name="sui_sample_privacy_policy">Tietosuojailmoitus</string>
+    <string name="sui_sample_recommended">Suositellut</string>
+    <string name="sui_sample_recommended_apps">Suositellut</string>
+    <string name="sui_sample_search">Haku</string>
+    <string name="sui_sample_search_category_classic_games">Klassikkopelit</string>
+    <string name="sui_sample_search_category_movie_explanation">Elokuva-analyysit</string>
+    <string name="sui_sample_search_category_travel_guide">Matkaoppaat</string>
+    <string name="sui_sample_search_keyword_developer_platform">Kehittäjäalusta</string>
+    <string name="sui_sample_search_keyword_national_day_hot_activity">Huipputapahtumat</string>
+    <string name="sui_sample_search_keyword_national_day_niche_tourist_attractions">Matkasuositukset</string>
+    <string name="sui_sample_search_keyword_pico_new_gameplay">Uutta PICOssa</string>
+    <string name="sui_sample_search_result">Hakutulokset</string>
+    <string name="sui_sample_search_suggestion_design_guide">Suunnitteluohjeet</string>
+    <string name="sui_sample_search_suggestion_mom_retired_study_abroad">Tutustu XR-sovelluksiin</string>
+    <string name="sui_sample_search_suggestion_spatial_ui_tutorial">SpatialUI-komponenttien ohjeet</string>
+    <string name="sui_sample_storage_space_label">Tallennustila</string>
+    <string name="sui_sample_storage_usage_desc">Lataukset: 36,8 Gt, välimuisti: 495,9 Mt</string>
+    <string name="sui_sample_submit">Lähetä</string>
+    <string name="sui_sample_user_center">Minä</string>
+    <string name="sui_sample_user_name_placeholder">Käyttäjätunnus</string>
+    <string name="sui_sample_feedback_question_description">Kuvaus</string>
+</resources>
