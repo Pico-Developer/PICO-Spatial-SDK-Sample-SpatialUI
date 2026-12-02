@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!--
+  Copyright 2025 - 2026 PICO. All rights reserved.
+
+  Licensed under the Apache License, Version 2.0 (the "License");
+  you may not use this file except in compliance with the License.
+  You may obtain a copy of the License at
+
+      http://www.apache.org/licenses/LICENSE-2.0
+
+  Unless required by applicable law or agreed to in writing, software
+  distributed under the License is distributed on an "AS IS" BASIS,
+  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  See the License for the specific language governing permissions and
+  limitations under the License.
+-->
+<resources>
+    <string name="sui_sample_birthday_label">Birthday</string>
+    <string name="sui_sample_cancel">Cancel</string>
+    <string name="sui_sample_common_empty_description">No components to display</string>
+    <string name="sui_sample_common_empty_title">No Content</string>
+    <string name="sui_sample_component_usage_coach_mark">This app showcases common UI components. You can apply them directly to your own applications.</string>
+    <string name="sui_sample_component_usage_sample">SpatialUI Component Showcase</string>
+    <string name="sui_sample_confirm">Confirm</string>
+    <string name="sui_sample_content_detail_page_3d_convert">Convert to Spatial Photo</string>
+    <string name="sui_sample_content_detail_page_immersive_experience">Immersive View</string>
+    <string name="sui_sample_content_detail_page_mark_description">Only the \"Zoom In\", \"Convert to Spatial Photo\" and \"More\" buttons in the toolbar are interactive. Other controls are for demonstration purposes only.</string>
+    <string name="sui_sample_content_detail_page_mark_interactive_function">Interactive Features</string>
+    <string name="sui_sample_content_detail_page_more_actions">More</string>
+    <string name="sui_sample_content_detail_page_report">Report</string>
+    <string name="sui_sample_content_detail_page_share">Share</string>
+    <string name="sui_sample_content_detail_page_snack_message">Converting to Spatial Photo...</string>
+    <string name="sui_sample_content_detail_page_zoom_out">Zoom In</string>
+    <string name="sui_sample_content_detail_page_zoom_ratio">Zoom</string>
+    <string name="sui_sample_date_picker_title">Select Date</string>
+    <string name="sui_sample_feedback_label_problem_module">Module</string>
+    <string name="sui_sample_feedback_label_problem_type">Issue Type</string>
+    <string name="sui_sample_feedback_placeholder_problem_module_input">Enter the feature or app name</string>
+    <string name="sui_sample_feedback_problem_type_account">Account Issue</string>
+    <string name="sui_sample_feedback_problem_type_community">Community Features</string>
+    <string name="sui_sample_feedback_problem_type_suggestion">Suggestion</string>
+    <string name="sui_sample_feedback_problem_type_traffic">Traffic Issue</string>
+    <string name="sui_sample_follow">Follow</string>
+    <string name="sui_sample_follow_list_tab_follow_mutual">Mutuals</string>
+    <string name="sui_sample_follow_list_tab_followers">Followers</string>
+    <string name="sui_sample_follow_list_tab_following">Following</string>
+    <string name="sui_sample_follow_list_tab_recommended">Suggested</string>
+    <string name="sui_sample_font_size_desc">Adjust the app font size using the slider.</string>
+    <string name="sui_sample_font_size_label">Font Size</string>
+    <string name="sui_sample_font_size_large">Large</string>
+    <string name="sui_sample_font_size_small">Small</string>
+    <string name="sui_sample_function_settings">Features</string>
+    <string name="sui_sample_have_guess">Suggested for you</string>
+    <string name="sui_sample_i_known">Got It</string>
+    <string name="sui_sample_juvenile_mode_desc">This mode provides a curated selection of educational content. Features like gifting and top-ups will be disabled. Usage is limited to 40 minutes per day, and the app will be unavailable between 10PM and 6AM.</string>
+    <string name="sui_sample_juvenile_mode_label">Parental Controls</string>
+    <string name="sui_sample_juvenile_mode_title">Turn On Parental Controls</string>
+    <string name="sui_sample_nav_item_about">About</string>
+    <string name="sui_sample_nav_item_browser_history">History</string>
+    <string name="sui_sample_nav_item_download_history">Downloads</string>
+    <string name="sui_sample_nav_item_feedback">Feedback</string>
+    <string name="sui_sample_nav_item_follow_list">Connections</string>
+    <string name="sui_sample_nav_item_legal_notice">Legal</string>
+    <string name="sui_sample_nav_item_preference_analysis">Content Preferences</string>
+    <string name="sui_sample_nav_item_setting">General Settings</string>
+    <string name="sui_sample_phone_number_label">Phone Number</string>
+    <string name="sui_sample_privacy_policy">Privacy Notice</string>
+    <string name="sui_sample_recommended">Featured</string>
+    <string name="sui_sample_recommended_apps">Recommended</string>
+    <string name="sui_sample_search">Search</string>
+    <string name="sui_sample_search_category_classic_games">Classic Games</string>
+    <string name="sui_sample_search_category_movie_explanation">Movie Breakdowns</string>
+    <string name="sui_sample_search_category_travel_guide">Travel Guides</string>
+    <string name="sui_sample_search_keyword_developer_platform">Developer Platform</string>
+    <string name="sui_sample_search_keyword_national_day_hot_activity">Top Events</string>
+    <string name="sui_sample_search_keyword_national_day_niche_tourist_attractions">Travel Picks</string>
+    <string name="sui_sample_search_keyword_pico_new_gameplay">New on PICO</string>
+    <string name="sui_sample_search_result">Search Results</string>
+    <string name="sui_sample_search_suggestion_design_guide">Design Guidelines</string>
+    <string name="sui_sample_search_suggestion_mom_retired_study_abroad">Explore XR Apps</string>
+    <string name="sui_sample_search_suggestion_spatial_ui_tutorial">SpatialUI Component Tutorials</string>
+    <string name="sui_sample_storage_space_label">Storage</string>
+    <string name="sui_sample_storage_usage_desc">Downloads: 36.8GB, Cache: 495.9MB</string>
+    <string name="sui_sample_submit">Submit</string>
+    <string name="sui_sample_user_center">Me</string>
+    <string name="sui_sample_user_name_placeholder">Username</string>
+    <string name="sui_sample_feedback_question_description">Description</string>
+</resources>

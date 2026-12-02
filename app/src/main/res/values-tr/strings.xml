@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!--
+  Copyright 2025 - 2026 PICO. All rights reserved.
+
+  Licensed under the Apache License, Version 2.0 (the "License");
+  you may not use this file except in compliance with the License.
+  You may obtain a copy of the License at
+
+      http://www.apache.org/licenses/LICENSE-2.0
+
+  Unless required by applicable law or agreed to in writing, software
+  distributed under the License is distributed on an "AS IS" BASIS,
+  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  See the License for the specific language governing permissions and
+  limitations under the License.
+-->
+<resources>
+    <string name="sui_sample_birthday_label">Doğum Günü</string>
+    <string name="sui_sample_cancel">İptal</string>
+    <string name="sui_sample_common_empty_description">Görüntülenecek bileşen yok</string>
+    <string name="sui_sample_common_empty_title">İçerik Yok</string>
+    <string name="sui_sample_component_usage_coach_mark">Bu uygulama yaygın arayüz bileşenlerini tanıtır. Bunları doğrudan kendi uygulamalarında kullanabilirsin.</string>
+    <string name="sui_sample_component_usage_sample">SpatialUI Bileşen Tanıtımı</string>
+    <string name="sui_sample_confirm">Onayla</string>
+    <string name="sui_sample_content_detail_page_3d_convert">Uzamsal Fotoğrafa Dönüştür</string>
+    <string name="sui_sample_content_detail_page_immersive_experience">Sürükleyici Görünüm</string>
+    <string name="sui_sample_content_detail_page_mark_description">Araç çubuğunda yalnızca \"Yakınlaştır\", \"Uzamsal Fotoğrafa Dönüştür\" ve \"Daha Fazla\" düğmeleri interaktiftir. Diğer denetimler yalnızca gösterim amaçlıdır.</string>
+    <string name="sui_sample_content_detail_page_mark_interactive_function">Etkileşimli Özellikler</string>
+    <string name="sui_sample_content_detail_page_more_actions">Daha Fazla</string>
+    <string name="sui_sample_content_detail_page_report">Raporla</string>
+    <string name="sui_sample_content_detail_page_share">Paylaş</string>
+    <string name="sui_sample_content_detail_page_snack_message">Uzamsal Fotoğrafa Dönüştürülüyor...</string>
+    <string name="sui_sample_content_detail_page_zoom_out">Yakınlaştır</string>
+    <string name="sui_sample_content_detail_page_zoom_ratio">Yakınlaştır</string>
+    <string name="sui_sample_date_picker_title">Tarih Seç</string>
+    <string name="sui_sample_feedback_label_problem_module">Modül</string>
+    <string name="sui_sample_feedback_label_problem_type">Sorun Türü</string>
+    <string name="sui_sample_feedback_placeholder_problem_module_input">Özellik veya uygulama adı gir</string>
+    <string name="sui_sample_feedback_problem_type_account">Hesap Sorunu</string>
+    <string name="sui_sample_feedback_problem_type_community">Topluluk Özellikleri</string>
+    <string name="sui_sample_feedback_problem_type_suggestion">Öneri</string>
+    <string name="sui_sample_feedback_problem_type_traffic">Ağ Trafiği Sorunu</string>
+    <string name="sui_sample_follow">Takip Et</string>
+    <string name="sui_sample_follow_list_tab_follow_mutual">Karşılıklı Takipçiler</string>
+    <string name="sui_sample_follow_list_tab_followers">Takipçi</string>
+    <string name="sui_sample_follow_list_tab_following">Takip Edilen</string>
+    <string name="sui_sample_follow_list_tab_recommended">Önerilenler</string>
+    <string name="sui_sample_font_size_desc">Uygulamanın yazı tipi boyutunu kaydırıcıyı kullanarak ayarlayabilirsin.</string>
+    <string name="sui_sample_font_size_label">Yazı Tipi Boyutu</string>
+    <string name="sui_sample_font_size_large">Büyük</string>
+    <string name="sui_sample_font_size_small">Küçük</string>
+    <string name="sui_sample_function_settings">Özellikler</string>
+    <string name="sui_sample_have_guess">Sizin için önerilenler</string>
+    <string name="sui_sample_i_known">Anladım</string>
+    <string name="sui_sample_juvenile_mode_desc">Bu mod özenle seçilmiş eğitim içerikleri sunar. Hediye gönderme ve bakiye yükleme gibi özellikler devre dışı bırakılır. Kullanım günde 40 dakika ile sınırlıdır ve uygulama 22:00-06:00 saatleri arasında kullanılamaz.</string>
+    <string name="sui_sample_juvenile_mode_label">Ebeveyn Denetimleri</string>
+    <string name="sui_sample_juvenile_mode_title">Ebeveyn Denetimlerini Aç</string>
+    <string name="sui_sample_nav_item_about">Hakkında</string>
+    <string name="sui_sample_nav_item_browser_history">Geçmiş</string>
+    <string name="sui_sample_nav_item_download_history">İndirilenler</string>
+    <string name="sui_sample_nav_item_feedback">Geri Bildirim</string>
+    <string name="sui_sample_nav_item_follow_list">Bağlantılar</string>
+    <string name="sui_sample_nav_item_legal_notice">Yasal</string>
+    <string name="sui_sample_nav_item_preference_analysis">İçerik Tercihleri</string>
+    <string name="sui_sample_nav_item_setting">Genel Ayarlar</string>
+    <string name="sui_sample_phone_number_label">Telefon Numarası</string>
+    <string name="sui_sample_privacy_policy">Gizlilik Bildirimi</string>
+    <string name="sui_sample_recommended">Öne Çıkanlar</string>
+    <string name="sui_sample_recommended_apps">Önerilen</string>
+    <string name="sui_sample_search">Ara</string>
+    <string name="sui_sample_search_category_classic_games">Klasik Oyunlar</string>
+    <string name="sui_sample_search_category_movie_explanation">Film Açıklamaları</string>
+    <string name="sui_sample_search_category_travel_guide">Seyahat Rehberleri</string>
+    <string name="sui_sample_search_keyword_developer_platform">Geliştirici Platformu</string>
+    <string name="sui_sample_search_keyword_national_day_hot_activity">En İyi Etkinlikler</string>
+    <string name="sui_sample_search_keyword_national_day_niche_tourist_attractions">Seyahat Tavsiyeleri</string>
+    <string name="sui_sample_search_keyword_pico_new_gameplay">PICO\'da Yeni</string>
+    <string name="sui_sample_search_result">Arama Sonuçları</string>
+    <string name="sui_sample_search_suggestion_design_guide">Tasarım Rehberleri</string>
+    <string name="sui_sample_search_suggestion_mom_retired_study_abroad">XR Uygulamalarını Keşfet</string>
+    <string name="sui_sample_search_suggestion_spatial_ui_tutorial">SpatialUI Bileşen Eğitimleri</string>
+    <string name="sui_sample_storage_space_label">Depolama</string>
+    <string name="sui_sample_storage_usage_desc">İndirilenler: 36,8 GB, Önbellek: 495,9 MB</string>
+    <string name="sui_sample_submit">Gönder</string>
+    <string name="sui_sample_user_center">Ben</string>
+    <string name="sui_sample_user_name_placeholder">Kullanıcı adı</string>
+    <string name="sui_sample_feedback_question_description">Açıklama</string>
+</resources>
